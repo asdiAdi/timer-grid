@@ -13,6 +13,7 @@ const site = new StaticSiteStack(app, "TimerGridSiteStack", {
   ...env,
   secondLevelDomain: "carladi.com",
   subDomain: "timergrid",
+  externalDns: true,
 });
 
 const deploy = new GithubDeployStack(app, "TimerGridDeployStack", {
