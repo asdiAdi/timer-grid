@@ -26,3 +26,5 @@ cdk.out
 
 .env
 !.env.example
+
+AGENTS.md

@@ -87,7 +87,7 @@ export function CommandBar(){
 
   return (
     <div className="fixed bottom-0 inset-x-0 pb-6 bg-transparent pointer-events-none">
-      <div className="mx-auto w-[75%] border border-zinc-800 bg-zinc-950/95 backdrop-blur supports-[backdrop-filter]:bg-zinc-950/80 rounded-2xl overflow-hidden shadow-2xl pointer-events-auto">
+      <div className="mx-auto w-[calc(100%-2rem)] sm:w-[75%] border border-zinc-800 bg-zinc-950/95 backdrop-blur supports-[backdrop-filter]:bg-zinc-950/80 rounded-2xl overflow-hidden shadow-2xl pointer-events-auto">
       {/* log */}
       <div className="max-h-[10.5rem] overflow-auto px-4 py-2 space-y-1 text-xs font-mono">
         {log.slice(-4).map((l,i)=>(
@@ -102,7 +102,7 @@ export function CommandBar(){
           onChange={e=>setInput(e.target.value)}
           onKeyDown={onKeyDown}
           placeholder=" Enter"
-          className="flex-1 bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-2.5 text-sm text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-violet-500/50 focus:border-violet-500"
+          className="min-w-0 flex-1 bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-2.5 text-sm text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-violet-500/50 focus:border-violet-500"
         />
         <button onClick={()=>{execute(input); setInput('');}} className="shrink-0 rounded-xl bg-violet-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-violet-700">Send</button>
       </div>
